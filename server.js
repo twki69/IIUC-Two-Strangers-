@@ -7,8 +7,8 @@ const INDEX = Buffer.from('PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+C
 // ---------- Content filter ----------
 const collapse = s => s.replace(/(.)\1+/gu, '$1'); // baal -> bal, fuuuck -> fuck
 const BLOCKED = new Set([
-  'ba', 'baal', 'shawwa', 'dhon', 'heda', 'fuck', 'sex', 'choda', 'chudi', 'sona',
-  'বাল', 'বা', 'শালা', 'ধন', 'ধোন', 'হেডা', 'চোদা', 'চুদি', 'সেক্স', 'সোনা', 'শাওয়া'
+  'ba', 'baal', 'shawwa', 'dhon', 'heda', 'fuck', 'sex', 'choda', 'chudi', 'sona', 'voda', 'nunu' , 'mc' , 'bc', 'khankirpola', 'khanki', 'magi', 
+  'বাল', 'বা', 'শালা', 'ধন', 'ধোন', 'হেডা', 'চোদা', 'চুদি', 'সেক্স', 'সোনা', 'শাওয়া', 'ভোদা' , 'মাদারচোদ' , 'মাগিরপোলা' , 'মাগী' ,
 ].map(collapse));
 const LEET = { '@': 'a', '$': 's', '0': 'o', '1': 'i', '3': 'e', '4': 'a', '5': 's', '7': 't' };
 const BN_DIGITS = '০১২৩৪৫৬৭৮৯';
